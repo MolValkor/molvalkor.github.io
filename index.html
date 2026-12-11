@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MolValkor Forge · Games and tools built with AI</title>
+<title>MolValkor Forge · Apps, tools and games built with AI</title>
 <meta name="description" content="Browser games and web tools built with AI by Zachary Chandler: Runeforge, Guardians of Malabor and Cinderwell to play or download, plus live sites like FedForge.">
 <link rel="canonical" href="https://molvalkor.github.io/">
-<meta name="theme-color" content="#0b0a09">
+<meta name="theme-color" content="#121518">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -134,39 +134,202 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip" href="#games">Skip to games</a>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="site-head">
-  <div class="wrap">
-    <div class="brand">
+  <div class="wrap head-bar">
+    <a class="brand" href="#home" aria-label="MolValkor Forge home">
       <div class="mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M12 2c2.4 3.9 5.6 5.6 5.6 10.4a5.6 5.6 0 0 1-11.2 0c0-2.4 1.6-4 2.4-5.6.8 2.4 1.6 3.2 3.2 3.2-.8-3.2-.8-5.6 0-8z" fill="#e8833a"/><path d="M12 13c1.2 1.4 2.2 2.2 2.2 3.6a2.2 2.2 0 0 1-4.4 0c0-1.2.9-2 2.2-3.6z" fill="#fcd9a8"/></svg>
+        <svg viewBox="0 0 24 24"><path d="M12 2c2.4 3.9 5.6 5.6 5.6 10.4a5.6 5.6 0 0 1-11.2 0c0-2.4 1.6-4 2.4-5.6.8 2.4 1.6 3.2 3.2 3.2-.8-3.2-.8-5.6 0-8z" fill="#22c55e"/><path d="M12 13c1.2 1.4 2.2 2.2 2.2 3.6a2.2 2.2 0 0 1-4.4 0c0-1.2.9-2 2.2-3.6z" fill="#bbf7d0"/></svg>
       </div>
-      <h1 data-site-name>MolValkor Forge</h1>
-    </div>
-    <p class="tagline">Games and tools I build with AI.</p>
-    <nav class="head-nav" aria-label="Sections">
-      <a href="#games">Games</a>
-      <a href="#sites">Sites</a>
-      <a href="#projects">Projects</a>
-      <a href="https://tracker.chandler-zak.workers.dev" rel="noopener">Tracker</a>
+      <span class="brand-name" data-site-name>MolValkor Forge</span>
+    </a>
+    <nav class="tabs" aria-label="Pages">
+      <a href="#home" data-tab="home">Home</a>
+      <a href="#projects" data-tab="projects">Projects</a>
+      <a href="#trackers" data-tab="trackers">Trackers</a>
+      <a href="#games" data-tab="games">Games</a>
     </nav>
   </div>
 </header>
 
-<main id="main">
-  <section id="games">
+<main id="main" tabindex="-1">
+  <section id="page-home" class="page" data-page="home" aria-labelledby="home-title">
+    <div class="wrap">
+      <div class="hero">
+        <h1 id="home-title" data-site-name>MolValkor Forge</h1>
+        <p class="tagline">Apps, tools and games I build with AI.</p>
+      </div>
+      <div class="jump">
+        <a class="jump-card" href="#projects">
+          <span class="jump-k">Projects</span>
+          <span class="jump-t">Live sites and tools</span>
+          <span class="jump-d">FedForge, Ordexly, Kitwright, CottageLabel, Valkor, The Forge and more.</span>
+          <span class="jump-go" aria-hidden="true">Open ›</span>
+        </a>
+        <a class="jump-card" href="#trackers">
+          <span class="jump-k">Trackers</span>
+          <span class="jump-t">Tracker &amp; Business Dashboard</span>
+          <span class="jump-d">Personal Tracker and the DeepScan Business Dashboard. Both need a sign-in.</span>
+          <span class="jump-go" aria-hidden="true">Open ›</span>
+        </a>
+        <a class="jump-card" href="#games">
+          <span class="jump-k">Games</span>
+          <span class="jump-t">Browser games</span>
+          <span class="jump-d">Runeforge, Guardians of Malabor and Cinderwell to play or download.</span>
+          <span class="jump-go" aria-hidden="true">Open ›</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-projects" class="page" data-page="projects" aria-labelledby="projects-title">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Games</h2>
+        <h2 id="projects-title">Live sites</h2>
+        <p class="note">Live websites I've built with AI. These open the real sites.</p>
+      </div>
+      <div class="sites">
+        <a class="site" href="https://thefedforge.com" target="_blank" rel="noopener">
+          <div class="thumb"><img src="img/fedforge.webp" width="800" height="500" alt="FedForge home page: headline about which public companies win U.S. federal awards, with Browse awards and Follow new awards (RSS) buttons" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>FedForge <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></h3>
+            <p class="desc">A radar for U.S. federal awards and contracts: which public companies won what, with deal, status, sourced dollars and the official source. New awards also come as an RSS feed you can follow.</p>
+            <span class="url">thefedforge.com</span>
+          </div>
+        </a>
+
+        <a class="site" href="https://sound-evidence-hub.netlify.app" target="_blank" rel="noopener">
+          <div class="thumb"><img src="img/sound-evidence-hub.webp" width="800" height="500" alt="Sound Evidence home page: research companion for sound healing" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>Sound Evidence Hub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></h3>
+            <p class="desc">An evidence companion for sound healing: study cards on music, singing bowls and related practices, with honest evidence labels. Made for my wife's business.</p>
+            <span class="url">sound-evidence-hub.netlify.app</span>
+          </div>
+        </a>
+
+        <a class="site" href="https://precious-dodol-374cd6.netlify.app" target="_blank" rel="noopener">
+          <div class="thumb"><img src="img/ironman-vault.webp" width="800" height="500" alt="The Ironman Vault home page: OSRS Ironman and Bronzeman guides" loading="lazy" decoding="async"></div>
+          <div class="body">
+            <h3>The Ironman Vault <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></h3>
+            <p class="desc">A chronological, mode-aware progression hub for Old School RuneScape Ironman and Bronzeman accounts, gathering guides, videos and wiki data into ordered steps.</p>
+            <span class="url">precious-dodol-374cd6.netlify.app</span>
+          </div>
+        </a>
+      </div>
+      <div class="sec-head sec-gap">
+        <h2>All projects</h2>
+        <p class="note">Everything I'm building, in one place. Some code is private, so not every project has a link.</p>
+      </div>
+      <ul class="projects">
+        <li class="proj">
+          <div class="proj-main"><h3>FedForge</h3><p class="desc">Radar for U.S. federal awards and contracts won by public companies.</p></div>
+          <span class="status s-live">Live</span>
+          <div class="proj-links"><a href="https://thefedforge.com" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a><a href="https://github.com/MolValkor/FedForge" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Ordexly</h3><p class="desc">Compliance deadline calendar for businesses and accounting firms.</p></div>
+          <span class="status s-live">Live</span>
+          <div class="proj-links"><a href="https://ordexly.com" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Sound Evidence Hub</h3><p class="desc">Evidence companion for sound healing, with honest evidence labels.</p></div>
+          <span class="status s-live">Live</span>
+          <div class="proj-links"><a href="https://sound-evidence-hub.netlify.app" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a><a href="https://github.com/MolValkor/sound-evidence-hub" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>RunePulse</h3><p class="desc">OSRS Grand Exchange dashboard: margins, movers, arbitrage routes and update watch.</p></div>
+          <span class="status s-live">Live</span>
+          <div class="proj-links"><a href="https://molvalkor.github.io/RuneVest.Com/" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a><a href="https://github.com/MolValkor/RuneVest.Com" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>The Ironman Vault</h3><p class="desc">Mode-aware progression hub for OSRS Ironman and Bronzeman accounts.</p></div>
+          <span class="status s-live">Live</span>
+          <div class="proj-links"><a href="https://precious-dodol-374cd6.netlify.app" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a><a href="https://github.com/MolValkor/The-Ironman-Vault" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Study app</h3><p class="desc">Practice-test study app for a standardized aptitude exam.</p></div>
+          <span class="status s-live">Live (early preview)</span>
+          <div class="proj-links"><a href="https://molvalkor.github.io/asvab/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>CottageLabel</h3><p class="desc">Nutrition panels, ingredient and allergen lines, and batch costing for home bakers and cottage-food makers.</p></div>
+          <span class="status s-live">Live (free early preview)</span>
+          <div class="proj-links"><a href="https://molvalkor.github.io/cottagelabel/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Kitwright</h3><p class="desc">Spreadsheet kits with tested formulas for service businesses and bookkeepers: job costing, pricing, month-end close, 13-week cash flow.</p></div>
+          <span class="status s-live">Live (free early preview)</span>
+          <div class="proj-links"><a href="https://molvalkor.github.io/kitwright/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Valkor</h3><p class="desc">Desk AI companion robot: voice, expressive eyes and gestures, unlocked as hardware is added.</p></div>
+          <span class="status s-progress">In progress</span>
+          <div class="proj-links"><a href="https://molvalkor.github.io/valkor/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>The Forge</h3><p class="desc">Parts workshop for my robotics bench: inventory, what works with what, project ideas, and an interactive breadboard and schematic bench.</p></div>
+          <span class="status s-live">Live</span>
+          <div class="proj-links"><a href="https://molvalkor.github.io/forge/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Personal blog</h3><p class="desc">A blog where I write about my life and tell my story.</p></div>
+          <span class="status s-planned">Planned</span>
+          <div class="proj-links"><span class="nolink">Private</span></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Portfolio</h3><p class="desc">Engineering portfolio site.</p></div>
+          <span class="status s-paused">Paused</span>
+          <div class="proj-links"><span class="nolink">Private</span></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Mol Toolkit</h3><p class="desc">Small, well-commented PowerShell tools for everyday Windows chores.</p></div>
+          <span class="status s-live">Live</span>
+          <div class="proj-links"><span class="nolink">Private</span></div>
+        </li>
+        <li class="proj">
+          <div class="proj-main"><h3>Engineer-30</h3><p class="desc">30-day practice run: branch, code, tests, PR, review, merge.</p></div>
+          <span class="status s-progress">In progress</span>
+          <div class="proj-links"><span class="nolink">Private</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="page-trackers" class="page" data-page="trackers" aria-labelledby="trackers-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="trackers-title">Trackers</h2>
+        <p class="note">Private dashboards. Each one asks for a password before it shows anything.</p>
+      </div>
+      <div class="trackers">
+        <a class="tracker" href="https://tracker.chandler-zak.workers.dev" target="_blank" rel="noopener">
+          <span class="lock" aria-hidden="true">🔒</span>
+          <h3>Personal Tracker <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></h3>
+          <p class="desc">Daily habits, journal, quests and history.</p>
+          <span class="url">tracker.chandler-zak.workers.dev</span>
+        </a>
+        <a class="tracker" href="https://ops.chandler-zak.workers.dev" target="_blank" rel="noopener">
+          <span class="lock" aria-hidden="true">🔒</span>
+          <h3>Business Dashboard <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></h3>
+          <p class="desc">DeepScan Federation ventures at a glance.</p>
+          <span class="url">ops.chandler-zak.workers.dev</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="page-games" class="page" data-page="games" aria-labelledby="games-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="games-title">Games</h2>
         <p class="note">Each game is one self-contained HTML file. Saves stay in your browser (localStorage), so clearing site data wipes them and they don't sync between devices.</p>
       </div>
-
       <div class="grid">
 
         <article class="card">
           <div class="thumb">
-            <img src="img/runeforge.webp" width="800" height="500" decoding="async" fetchpriority="high" alt="Runeforge: the Journey screen with a dungeon map, the task box and the code editor">
+            <img src="img/runeforge.webp" width="800" height="500" decoding="async" loading="lazy" alt="Runeforge: the Journey screen with a dungeon map, the task box and the code editor">
             <span class="ver">v212</span>
           </div>
           <div class="body">
@@ -212,51 +375,9 @@
         </article>
 
       </div>
-    </div>
-  </section>
-
-  <section id="sites">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Sites</h2>
-        <p class="note">Live websites I've built with AI. These open the real sites.</p>
-      </div>
-
-      <div class="sites">
-        <a class="site" href="https://thefedforge.com" target="_blank" rel="noopener">
-          <div class="thumb"><img src="img/fedforge.webp" width="800" height="500" alt="FedForge home page: headline about which public companies win U.S. federal awards, with Browse awards and Follow new awards (RSS) buttons" loading="lazy" decoding="async"></div>
-          <div class="body">
-            <h3>FedForge <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></h3>
-            <p class="desc">A radar for U.S. federal awards and contracts: which public companies won what, with deal, status, sourced dollars and the official source. New awards also come as an RSS feed you can follow.</p>
-            <span class="url">thefedforge.com</span>
-          </div>
-        </a>
-
-        <a class="site" href="https://sound-evidence-hub.netlify.app" target="_blank" rel="noopener">
-          <div class="thumb"><img src="img/sound-evidence-hub.webp" width="800" height="500" alt="Sound Evidence home page: research companion for sound healing" loading="lazy" decoding="async"></div>
-          <div class="body">
-            <h3>Sound Evidence Hub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></h3>
-            <p class="desc">An evidence companion for sound healing: study cards on music, singing bowls and related practices, with honest evidence labels. Made for my wife's business.</p>
-            <span class="url">sound-evidence-hub.netlify.app</span>
-          </div>
-        </a>
-
-        <a class="site" href="https://precious-dodol-374cd6.netlify.app" target="_blank" rel="noopener">
-          <div class="thumb"><img src="img/ironman-vault.webp" width="800" height="500" alt="The Ironman Vault home page: OSRS Ironman and Bronzeman guides" loading="lazy" decoding="async"></div>
-          <div class="body">
-            <h3>The Ironman Vault <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></h3>
-            <p class="desc">A chronological, mode-aware progression hub for Old School RuneScape Ironman and Bronzeman accounts, gathering guides, videos and wiki data into ordered steps.</p>
-            <span class="url">precious-dodol-374cd6.netlify.app</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-  <section id="projects">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Projects</h2>
-        <p class="note">Everything I'm building, in one place. Some code is private, so not every project has a link.</p>
+      <div class="sec-head sec-gap">
+        <h2>Game projects</h2>
+        <p class="note">Editions, companion sites and games still in the works.</p>
       </div>
       <ul class="projects">
         <li class="proj">
@@ -284,86 +405,6 @@
           <span class="status s-progress">In progress</span>
           <div class="proj-links"><span class="nolink">Private</span></div>
         </li>
-        <li class="proj">
-          <div class="proj-main"><h3>FedForge</h3><p class="desc">Radar for U.S. federal awards and contracts won by public companies.</p></div>
-          <span class="status s-live">Live</span>
-          <div class="proj-links"><a href="https://thefedforge.com" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a><a href="https://github.com/MolValkor/FedForge" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Ordexly</h3><p class="desc">Compliance deadline calendar for businesses and accounting firms.</p></div>
-          <span class="status s-live">Live</span>
-          <div class="proj-links"><a href="https://ordexly.com" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Sound Evidence Hub</h3><p class="desc">Evidence companion for sound healing, with honest evidence labels.</p></div>
-          <span class="status s-live">Live</span>
-          <div class="proj-links"><a href="https://sound-evidence-hub.netlify.app" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a><a href="https://github.com/MolValkor/sound-evidence-hub" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>RunePulse</h3><p class="desc">OSRS Grand Exchange dashboard: margins, movers, arbitrage routes and update watch.</p></div>
-          <span class="status s-live">Live</span>
-          <div class="proj-links"><a href="https://molvalkor.github.io/RuneVest.Com/" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a><a href="https://github.com/MolValkor/RuneVest.Com" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>The Ironman Vault</h3><p class="desc">Mode-aware progression hub for OSRS Ironman and Bronzeman accounts.</p></div>
-          <span class="status s-live">Live</span>
-          <div class="proj-links"><a href="https://precious-dodol-374cd6.netlify.app" target="_blank" rel="noopener">Site <span aria-hidden="true">↗</span></a><a href="https://github.com/MolValkor/The-Ironman-Vault" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>B.I.G</h3><p class="desc">Landing page for a local apartment trash valet service.</p></div>
-          <span class="status s-paused">Paused</span>
-          <div class="proj-links"><a href="https://github.com/MolValkor/B.I.G" target="_blank" rel="noopener">Repo <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Study app</h3><p class="desc">Practice-test study app for a standardized aptitude exam.</p></div>
-          <span class="status s-live">Live (early preview)</span>
-          <div class="proj-links"><a href="https://molvalkor.github.io/asvab/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>CottageLabel</h3><p class="desc">Nutrition panels, ingredient and allergen lines, and batch costing for home bakers and cottage-food makers.</p></div>
-          <span class="status s-live">Live (free early preview)</span>
-          <div class="proj-links"><a href="https://molvalkor.github.io/cottagelabel/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Kitwright</h3><p class="desc">Spreadsheet kits with tested formulas for service businesses and bookkeepers: job costing, pricing, month-end close, 13-week cash flow.</p></div>
-          <span class="status s-live">Live (free early preview)</span>
-          <div class="proj-links"><a href="https://molvalkor.github.io/kitwright/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Visual Vibe</h3><p class="desc">Astrology and brand-archetype brand builder: birth chart placements, archetype quiz, visual directions and a Brand Studio with live stock photos.</p></div>
-          <span class="status s-progress">Prototype</span>
-          <div class="proj-links"><a href="https://yourvisualvibe.com/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Valkor</h3><p class="desc">Desk AI companion robot: voice, expressive eyes and gestures, unlocked as hardware is added.</p></div>
-          <span class="status s-progress">In progress</span>
-          <div class="proj-links"><a href="https://molvalkor.github.io/valkor/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>The Forge</h3><p class="desc">Parts workshop for my robotics bench: inventory, what works with what, project ideas, and an interactive breadboard and schematic bench.</p></div>
-          <span class="status s-live">Live</span>
-          <div class="proj-links"><a href="https://molvalkor.github.io/forge/" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Personal blog</h3><p class="desc">A blog where I write about my life and tell my story.</p></div>
-          <span class="status s-planned">Planned</span>
-          <div class="proj-links"><span class="nolink">Private</span></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Portfolio</h3><p class="desc">Engineering portfolio site.</p></div>
-          <span class="status s-paused">Paused</span>
-          <div class="proj-links"><span class="nolink">Private</span></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Mol Toolkit</h3><p class="desc">Small, well-commented PowerShell tools for everyday Windows chores.</p></div>
-          <span class="status s-live">Live</span>
-          <div class="proj-links"><span class="nolink">Private</span></div>
-        </li>
-        <li class="proj">
-          <div class="proj-main"><h3>Engineer-30</h3><p class="desc">30-day practice run: branch, code, tests, PR, review, merge.</p></div>
-          <span class="status s-progress">In progress</span>
-          <div class="proj-links"><span class="nolink">Private</span></div>
-        </li>
       </ul>
     </div>
   </section>
@@ -371,7 +412,7 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <span>Built by Zachary Chandler with AI · Last updated <time datetime="2026-11">Nov 2026</time></span>
+    <span>Built by Zachary Chandler with AI · Last updated <time datetime="2026-12">Dec 2026</time></span>
     <span data-site-name>MolValkor Forge</span>
   </div>
 </footer>
